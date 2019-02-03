@@ -1,0 +1,31 @@
+If you encounter a problem with a game you might get asked to upload a trace file captured with [apitrace](https://apitrace.github.io/).
+
+To do that with this Standalone version:
+* Download and extract a [Windows binary release](https://people.freedesktop.org/~jrfonseca/apitrace/apitrace-msvc-latest.7z) to a directory which is exposed via WINE (like `$HOME/.wine/drive_c`)
+* Copy apitrace's `d3d9.dll` (`x86/lib/wrappers/d3d9.dll` for 32bit games and `x64/lib/wrappers/d3d9.dll` for 64bit ones) to the directory where the main game executable resides
+* Set the envvar `TRACE_FILE` to the trace filename
+* Run the game, showcase the problematic spot, exit it again (keep it short, traces can get huge)
+* Remove apitrace's `d3d9.dll` again
+* Compress the trace file and upload to your favorite file hosting service
+
+Example:
+````
+export WINEDEBUG=fixme-all,+debugstr
+export TRACE_FILE=d3d9.trace
+cd ~/.wine/drive_c/Fallout
+cp ../apitrace-msvc/x86/lib/wrappers/d3d9.dll .
+wine falloutwHR.exe
+rm d3d9.dll
+xz -vk d3d9.trace
+````
+
+Upon starting the game you'll get:
+````
+apitrace: loaded into C:\Fallout\falloutwHR.exe
+apitrace: tracing to d3d9.trace
+````
+
+And afterwards you can replay that trace:
+````
+wine ../apitrace-msvc/x86/bin/apitrace.exe replay d3d9.trace
+````
