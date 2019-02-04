@@ -1,7 +1,7 @@
 Gallium Nine Standalone requires the [Meson Build](https://mesonbuild.com/) system and `winegcc` to build binaries usable by WINE.
 
 The build dependencies are:
-* WINE tools (`winegcc`, `wrc`, `winebuild`)
+* WINE tools (`winegcc`, `wrc`, `winebuild`) (WINE >= 4 recommended, see [below](#WINE))
 * libwine
 * d3dadapter9
 * libx11
@@ -31,3 +31,6 @@ To get started, it is recommended to use the script `release.sh`, which will bui
 For project specific meson options, see [meson_options.txt](https://github.com/iXit/wine-nine-standalone/blob/master/meson_options.txt).
 
 Example: `./release.sh -o $HOME/gallium-nine.standalone.tar.gz -- -Ddri2=true`
+
+# WINE
+`winegcc` from WINE earlier than 4.0 is affected by bugs which make compilation quite painful. If your distro doesn't offer a fixed version, it's recommended to use the [WineHQ packages](https://wiki.winehq.org/Download) instead.
