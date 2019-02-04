@@ -6,6 +6,3 @@ Starting with [Debian _buster_](https://www.debian.org/releases/buster/) and [Ub
 
 # libd3dadapter9-mesa-dev
 Earlier releases don't ship this package, but it's possible to use [Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa) or [Oibaf PPA](https://launchpad.net/~oibaf/+archive/ubuntu/graphics-drivers/) on those systems. With those, the required library and headers are located in `mesa-common-dev` instead of `libd3dadapter9-mesa-dev`.
-
-# WINE
-`winegcc` from WINE earlier than 4.0 is affected by bugs which make compilation quite painful. If your WINE version is affected, it's recommended to use the [WineHQ packages](https://wiki.winehq.org/Download) instead.
