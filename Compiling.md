@@ -5,7 +5,6 @@ The build dependencies are:
 * libwine
 * d3dadapter9
 * libx11
-* libxext
 * libx11-xcb
 * libxcb
 * libxcb-dri3
@@ -13,6 +12,7 @@ The build dependencies are:
 * libxcb-xfixes
 
 And optionally, for the DRI2 fallback:
+* libxcb-dri2
 * libgl
 * libegl
 
