@@ -1,7 +1,7 @@
 If you encounter a problem with a game you might get asked to upload a trace file captured with [apitrace](https://apitrace.github.io/).
 
 To do that with this Standalone version:
-* Download and extract a [Windows binary release](https://people.freedesktop.org/~jrfonseca/apitrace/apitrace-msvc-latest.7z) to a directory which is exposed via WINE (like `$HOME/.wine/drive_c`)
+* Download and extract a [Windows binary release](https://github.com/apitrace/apitrace/releases) to a directory which is exposed via WINE (like `$HOME/.wine/drive_c`)
 * Set the envvar `WINEDLLOVERRIDES` to `d3d9.dll=n,b`
 * Set the envvar `TRACE_FILE` to the trace filename
 * Copy apitrace's `d3d9.dll` (`x86/lib/wrappers/d3d9.dll` for 32bit games and `x64/lib/wrappers/d3d9.dll` for 64bit ones) to the directory where the main game executable resides
