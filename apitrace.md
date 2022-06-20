@@ -7,7 +7,7 @@ To do that with this Standalone version:
 * Copy apitrace's `d3d9.dll` (`x86/lib/wrappers/d3d9.dll` for 32bit games and `x64/lib/wrappers/d3d9.dll` for 64bit ones) to the directory where the main game executable resides
 * Run the game, showcase the problematic spot, exit it again (keep it short, traces can get huge)
 * Remove apitrace's `d3d9.dll` again
-* Compress the trace file and upload to your favorite file hosting service
+* Compress the trace file (preferably with `apitrace repack -b original.trace compressed.trace`) and upload to your favorite file hosting service
 
 Example:
 ````
