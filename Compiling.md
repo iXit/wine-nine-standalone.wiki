@@ -1,7 +1,7 @@
 Gallium Nine Standalone requires the [Meson Build](https://mesonbuild.com/) system and `winegcc` to build binaries usable by WINE.
 
 The build dependencies are:
-* WINE tools (`winegcc`, `wrc`, `winebuild`) (WINE >= 4 recommended, see [below](#WINE))
+* WINE tools (`winegcc`, `wrc`, `winebuild`)
 * libwine
 * d3dadapter9
 * libx11
