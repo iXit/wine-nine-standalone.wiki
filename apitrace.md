@@ -18,7 +18,7 @@ cd ~/.wine/drive_c/Fallout
 cp ../apitrace-msvc/x86/lib/wrappers/d3d9.dll .
 wine falloutwHR.exe
 rm d3d9.dll
-xz -vk d3d9.trace
+wine ../apitrace-msvc/x86/bin/apitrace.exe repack -b d3d9.trace d3d9_repack.trace
 ````
 
 Upon starting the game you'll get:
